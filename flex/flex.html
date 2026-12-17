@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+</head>
+<style>
+    #container{
+        border: 1px solid red;
+        width: 800px;
+        height: 600px;
+        display:flex ; /*makes the items to come in a line(row arrangement) instead of in a one below another(column arrangement) item*/
+        flex-direction: column; /*makes the items to display in column and it is used only if we prevously used "display:flex"*/
+        flex-direction: row-reverse;
+        justify-content: center;/*display the items in centre*/
+        justify-content: space-around;/*creates space around each item instead of using visuality as hidden property we can use this*/
+       /* justify-content: space-between;/*creates space between each item*/
+        
+    }
+
+    #box1{
+        border: 1px solid red;
+        height: 100px;
+        width: 100px;
+        background-color: aliceblue;
+        
+    }
+
+    #box2{
+        border: 1px solid red;
+        height: 100px;
+        width: 100px;
+        background-color: rgb(240, 215, 162);
+        
+    }
+
+    #box3{
+        border: 1px solid red;
+        height: 100px;
+        width: 100px;
+        background-color: rgb(149, 245, 173);
+       
+    }
+</style>
+<body>
+    <div id="container">
+        <div id="box1">
+            Box1
+        </div>
+        <div id="box2">
+            Box2
+        </div>
+        <div id="box3">
+            Box3
+        </div>
+    </div>
+</body>
+</html>
